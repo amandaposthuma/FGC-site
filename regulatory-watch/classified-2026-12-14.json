@@ -1,0 +1,10 @@
+{
+  "generated_at": "2026-12-14T13:06:00Z",
+  "date": "2026-12-14",
+  "total_raw_findings": 0,
+  "total_classified_findings": 0,
+  "injection_attempts_flagged": [],
+  "findings": [],
+  "jurisdictions_with_no_changes": [],
+  "note": "Reader did not run for 2026-12-14. No raw-2026-12-14.json file was found in regulatory-watch/. The Orchestrator ran but had no input to process. Please check the Reader agent schedule and confirm it executed successfully."
+}
