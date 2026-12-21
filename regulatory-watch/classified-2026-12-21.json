@@ -1,0 +1,10 @@
+{
+  "generated_at": "2026-12-21T13:07:10Z",
+  "date": "2026-12-21",
+  "note": "regulatory-watch/raw-2026-12-21.json was not found. The Reader did not run (latest raw file is raw-2026-10-19.json). No findings classified.",
+  "total_raw_findings": 0,
+  "total_classified_findings": 0,
+  "injection_attempts_flagged": [],
+  "findings": [],
+  "jurisdictions_with_no_changes": []
+}
