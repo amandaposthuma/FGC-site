@@ -1,0 +1,10 @@
+{
+  "generated_at": "2026-12-28T13:07:10Z",
+  "date": "2026-12-28",
+  "total_raw_findings": 0,
+  "total_classified_findings": 0,
+  "injection_attempts_flagged": [],
+  "note": "Reader did not run: raw-2026-12-28.json not found. No findings classified.",
+  "findings": [],
+  "jurisdictions_with_no_changes": []
+}
